@@ -1,5 +1,11 @@
 # Obsidian 2Hop Links Plugin
 
+> [!IMPORTANT]
+> This plugin is no longer maintained and this repository is archived.
+> Please use [2Hop Links Plus](https://github.com/L7Cy/obsidian-2hop-links-plus) by L7Cy instead.
+> It is a fork of this plugin with more features, including mobile support,
+> and is available from Obsidian's community plugins as "2Hop Links Plus".
+
 This plugin will display the page linked 2hop ahead.
 It displays the link at the bottom of the Markdown editor.
 With this plugin, you can roam the digital garden freely.
